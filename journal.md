@@ -600,3 +600,4 @@
 - 2026-11-28 08:26 - style: align chained calls
 - 2026-11-28 09:24 - docs: add troubleshooting section
 - 2026-11-28 10:14 - notes: summarize conference talk
+- 2026-11-28 10:54 - docs: polish changelog entries
