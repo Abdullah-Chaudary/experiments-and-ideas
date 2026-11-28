@@ -598,3 +598,4 @@
 - 2026-11-28 00:03 - style: fix inconsistent quotes
 - 2026-11-28 01:02 - wip: stage exploratory change
 - 2026-11-28 08:26 - style: align chained calls
+- 2026-11-28 09:24 - docs: add troubleshooting section
