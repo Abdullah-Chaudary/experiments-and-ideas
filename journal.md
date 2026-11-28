@@ -603,3 +603,4 @@
 - 2026-11-28 10:54 - docs: polish changelog entries
 - 2026-11-28 11:38 - fix: avoid stale cache reads
 - 2026-11-28 11:58 - docs: rewrite getting-started guide
+- 2026-11-28 12:59 - test: add regression test for #123
