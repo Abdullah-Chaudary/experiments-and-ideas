@@ -601,3 +601,4 @@
 - 2026-11-28 09:24 - docs: add troubleshooting section
 - 2026-11-28 10:14 - notes: summarize conference talk
 - 2026-11-28 10:54 - docs: polish changelog entries
+- 2026-11-28 11:38 - fix: avoid stale cache reads
