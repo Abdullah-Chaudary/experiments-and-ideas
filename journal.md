@@ -612,3 +612,4 @@
 - 2026-11-29 14:22 - build: fix failing stage
 - 2026-12-01 06:35 - feat: add config validation helper
 - 2026-12-01 07:17 - fix: handle unicode filenames
+- 2026-12-01 08:18 - style: align chained calls
