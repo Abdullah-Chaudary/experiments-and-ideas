@@ -610,3 +610,4 @@
 - 2026-11-29 12:40 - docs: link related topics
 - 2026-11-29 13:55 - fix: escape special chars in output
 - 2026-11-29 14:22 - build: fix failing stage
+- 2026-12-01 06:35 - feat: add config validation helper
