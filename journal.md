@@ -613,3 +613,4 @@
 - 2026-12-01 06:35 - feat: add config validation helper
 - 2026-12-01 07:17 - fix: handle unicode filenames
 - 2026-12-01 08:18 - style: align chained calls
+- 2026-12-02 09:38 - fix: handle missing keys gracefully
