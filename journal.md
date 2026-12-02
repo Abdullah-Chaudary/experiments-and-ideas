@@ -615,3 +615,4 @@
 - 2026-12-01 08:18 - style: align chained calls
 - 2026-12-02 09:38 - fix: handle missing keys gracefully
 - 2026-12-02 10:54 - notes: sketch system design diagram
+- 2026-12-02 11:42 - test: add property-based checks
