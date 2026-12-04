@@ -618,3 +618,4 @@
 - 2026-12-02 11:42 - test: add property-based checks
 - 2026-12-03 08:19 - notes: log experiment results
 - 2026-12-03 09:08 - refactor: split large function into parts
+- 2026-12-04 23:31 - perf: preallocate buffers
