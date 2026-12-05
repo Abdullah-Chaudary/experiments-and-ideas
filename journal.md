@@ -626,3 +626,4 @@
 - 2026-12-05 11:55 - chore: tidy workspace settings
 - 2026-12-05 13:00 - feat: add template rendering
 - 2026-12-05 13:35 - refactor: streamline initialization flow
+- 2026-12-05 14:46 - notes: draft interview cheat sheet
