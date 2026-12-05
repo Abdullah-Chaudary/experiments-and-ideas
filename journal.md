@@ -620,3 +620,4 @@
 - 2026-12-03 09:08 - refactor: split large function into parts
 - 2026-12-04 23:31 - perf: preallocate buffers
 - 2026-12-05 00:04 - style: align table columns
+- 2026-12-05 00:36 - chore: tidy workspace settings
