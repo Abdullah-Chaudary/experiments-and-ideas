@@ -625,3 +625,4 @@
 - 2026-12-05 11:04 - style: align table columns
 - 2026-12-05 11:55 - chore: tidy workspace settings
 - 2026-12-05 13:00 - feat: add template rendering
+- 2026-12-05 13:35 - refactor: streamline initialization flow
