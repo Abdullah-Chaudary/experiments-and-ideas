@@ -639,3 +639,4 @@
 - 2026-12-06 15:41 - notes: outline weekend study plan
 - 2026-12-06 16:25 - wip: stage exploratory change
 - 2026-12-06 16:56 - test: mock external service calls
+- 2026-12-06 17:39 - refactor: tidy up module boundaries
