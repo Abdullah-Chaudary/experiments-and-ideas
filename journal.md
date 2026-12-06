@@ -640,3 +640,4 @@
 - 2026-12-06 16:25 - wip: stage exploratory change
 - 2026-12-06 16:56 - test: mock external service calls
 - 2026-12-06 17:39 - refactor: tidy up module boundaries
+- 2026-12-06 18:40 - notes: review yesterday's progress
