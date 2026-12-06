@@ -632,3 +632,4 @@
 - 2026-12-05 17:19 - notes: brainstorm feature ideas
 - 2026-12-06 09:06 - notes: plan next sprint backlog
 - 2026-12-06 10:23 - chore: bump base image tag
+- 2026-12-06 11:09 - chore: consolidate config files
