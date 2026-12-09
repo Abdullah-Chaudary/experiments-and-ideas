@@ -641,3 +641,4 @@
 - 2026-12-06 16:56 - test: mock external service calls
 - 2026-12-06 17:39 - refactor: tidy up module boundaries
 - 2026-12-06 18:40 - notes: review yesterday's progress
+- 2026-12-09 02:05 - fix: fix broken anchor links
