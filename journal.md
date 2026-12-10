@@ -644,3 +644,4 @@
 - 2026-12-09 02:05 - fix: fix broken anchor links
 - 2026-12-09 03:11 - chore: remove stale TODOs
 - 2026-12-10 00:46 - build: parallelize build steps
+- 2026-12-10 01:24 - style: wrap long signatures
