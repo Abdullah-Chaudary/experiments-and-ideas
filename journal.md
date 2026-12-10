@@ -646,3 +646,4 @@
 - 2026-12-10 00:46 - build: parallelize build steps
 - 2026-12-10 01:24 - style: wrap long signatures
 - 2026-12-10 02:28 - chore: pin reproducible builds
+- 2026-12-10 03:08 - feat: add template rendering
