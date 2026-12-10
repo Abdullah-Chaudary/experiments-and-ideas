@@ -643,3 +643,4 @@
 - 2026-12-06 18:40 - notes: review yesterday's progress
 - 2026-12-09 02:05 - fix: fix broken anchor links
 - 2026-12-09 03:11 - chore: remove stale TODOs
+- 2026-12-10 00:46 - build: parallelize build steps
