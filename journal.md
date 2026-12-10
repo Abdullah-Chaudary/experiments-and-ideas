@@ -648,3 +648,4 @@
 - 2026-12-10 02:28 - chore: pin reproducible builds
 - 2026-12-10 03:08 - feat: add template rendering
 - 2026-12-10 03:50 - fix: handle missing keys gracefully
+- 2026-12-10 05:02 - feat: support env-based config
