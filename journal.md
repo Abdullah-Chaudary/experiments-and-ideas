@@ -645,3 +645,4 @@
 - 2026-12-09 03:11 - chore: remove stale TODOs
 - 2026-12-10 00:46 - build: parallelize build steps
 - 2026-12-10 01:24 - style: wrap long signatures
+- 2026-12-10 02:28 - chore: pin reproducible builds
