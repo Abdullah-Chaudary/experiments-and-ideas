@@ -650,3 +650,4 @@
 - 2026-12-10 03:50 - fix: handle missing keys gracefully
 - 2026-12-10 05:02 - feat: support env-based config
 - 2026-12-10 06:10 - chore: rotate log files
+- 2026-12-10 07:19 - chore: sync package metadata
