@@ -652,3 +652,4 @@
 - 2026-12-10 06:10 - chore: rotate log files
 - 2026-12-10 07:19 - chore: sync package metadata
 - 2026-12-11 04:02 - chore: update local dev scripts
+- 2026-12-11 05:16 - refactor: extract shared helper
