@@ -655,3 +655,4 @@
 - 2026-12-11 05:16 - refactor: extract shared helper
 - 2026-12-11 06:16 - perf: avoid full array scans
 - 2026-12-11 07:30 - notes: list gotchas encountered
+- 2026-12-11 08:29 - test: add unit tests for parser
