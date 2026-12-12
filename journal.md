@@ -660,3 +660,4 @@
 - 2026-12-12 06:45 - fix: restore missing import
 - 2026-12-12 07:33 - notes: outline weekend study plan
 - 2026-12-12 08:09 - style: adjust naming to snake_case
+- 2026-12-12 09:08 - chore: tidy workspace settings
