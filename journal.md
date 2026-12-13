@@ -663,3 +663,4 @@
 - 2026-12-12 09:08 - chore: tidy workspace settings
 - 2026-12-13 05:19 - test: validate output format
 - 2026-12-13 06:17 - fix: avoid stale cache reads
+- 2026-12-13 07:18 - docs: expand FAQ coverage
