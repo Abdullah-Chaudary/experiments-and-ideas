@@ -665,3 +665,4 @@
 - 2026-12-13 06:17 - fix: avoid stale cache reads
 - 2026-12-13 07:18 - docs: expand FAQ coverage
 - 2026-12-14 06:10 - test: confirm sorting is stable
+- 2026-12-14 07:21 - fix: validate date range before parse
