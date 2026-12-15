@@ -666,3 +666,4 @@
 - 2026-12-13 07:18 - docs: expand FAQ coverage
 - 2026-12-14 06:10 - test: confirm sorting is stable
 - 2026-12-14 07:21 - fix: validate date range before parse
+- 2026-12-15 06:17 - refactor: streamline initialization flow
