@@ -671,3 +671,4 @@
 - 2026-12-15 07:47 - docs: reorganize topic index
 - 2026-12-15 08:50 - build: add reproducible build script
 - 2026-12-15 09:10 - feat: implement incremental backups
+- 2026-12-15 09:34 - test: assert stable ordering
