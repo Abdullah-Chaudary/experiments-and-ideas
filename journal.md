@@ -672,3 +672,4 @@
 - 2026-12-15 08:50 - build: add reproducible build script
 - 2026-12-15 09:10 - feat: implement incremental backups
 - 2026-12-15 09:34 - test: assert stable ordering
+- 2026-12-15 10:02 - wip: partial implementation of filter
