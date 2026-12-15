@@ -674,3 +674,4 @@
 - 2026-12-15 09:34 - test: assert stable ordering
 - 2026-12-15 10:02 - wip: partial implementation of filter
 - 2026-12-15 10:59 - notes: plan next sprint backlog
+- 2026-12-15 11:24 - chore: update editorconfig
