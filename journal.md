@@ -686,3 +686,4 @@
 - 2026-12-16 05:40 - chore: consolidate config files
 - 2026-12-16 06:31 - chore: bump base image tag
 - 2026-12-16 07:28 - fix: clamp values to valid bounds
+- 2026-12-16 08:21 - feat: introduce caching layer
