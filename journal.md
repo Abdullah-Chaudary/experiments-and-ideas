@@ -677,3 +677,4 @@
 - 2026-12-15 11:24 - chore: update editorconfig
 - 2026-12-15 12:29 - wip: snapshot before refactor
 - 2026-12-15 13:41 - feat: scaffold new module skeleton
+- 2026-12-16 01:47 - refactor: reduce duplicated logic
