@@ -681,3 +681,4 @@
 - 2026-12-16 02:11 - docs: expand FAQ coverage
 - 2026-12-16 02:42 - docs: add troubleshooting section
 - 2026-12-16 03:59 - chore: refresh CI cache key
+- 2026-12-16 04:53 - test: ensure idempotent runs
