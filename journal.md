@@ -679,3 +679,4 @@
 - 2026-12-15 13:41 - feat: scaffold new module skeleton
 - 2026-12-16 01:47 - refactor: reduce duplicated logic
 - 2026-12-16 02:11 - docs: expand FAQ coverage
+- 2026-12-16 02:42 - docs: add troubleshooting section
