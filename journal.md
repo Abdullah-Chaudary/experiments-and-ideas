@@ -683,3 +683,4 @@
 - 2026-12-16 03:59 - chore: refresh CI cache key
 - 2026-12-16 04:53 - test: ensure idempotent runs
 - 2026-12-16 05:14 - fix: reset state between runs
+- 2026-12-16 05:40 - chore: consolidate config files
