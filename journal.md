@@ -688,3 +688,4 @@
 - 2026-12-16 07:28 - fix: clamp values to valid bounds
 - 2026-12-16 08:21 - feat: introduce caching layer
 - 2026-12-16 13:43 - refactor: reduce duplicated logic
+- 2026-12-17 13:33 - feat: add batch processing mode
