@@ -690,3 +690,4 @@
 - 2026-12-16 13:43 - refactor: reduce duplicated logic
 - 2026-12-17 13:33 - feat: add batch processing mode
 - 2026-12-17 13:54 - test: add regression test for #123
+- 2026-12-18 13:09 - test: assert error messages
