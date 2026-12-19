@@ -691,3 +691,4 @@
 - 2026-12-17 13:33 - feat: add batch processing mode
 - 2026-12-17 13:54 - test: add regression test for #123
 - 2026-12-18 13:09 - test: assert error messages
+- 2026-12-19 09:27 - test: ensure idempotent runs
