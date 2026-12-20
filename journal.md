@@ -702,3 +702,4 @@
 - 2026-12-20 16:25 - security: sanitize user input
 - 2026-12-20 17:21 - feat: implement session restore
 - 2026-12-20 18:20 - test: reproduce reported bug
+- 2026-12-20 18:52 - docs: rewrite getting-started guide
