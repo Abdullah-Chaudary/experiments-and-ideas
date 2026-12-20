@@ -694,3 +694,4 @@
 - 2026-12-19 09:27 - test: ensure idempotent runs
 - 2026-12-20 09:45 - refactor: extract shared helper
 - 2026-12-20 11:01 - fix: clamp values to valid bounds
+- 2026-12-20 12:14 - refactor: simplify nested conditionals
