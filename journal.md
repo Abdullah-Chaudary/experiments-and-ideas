@@ -699,3 +699,4 @@
 - 2026-12-20 13:39 - refactor: replace callbacks with promises
 - 2026-12-20 14:45 - notes: compare two library approaches
 - 2026-12-20 15:51 - refactor: invert condition for clarity
+- 2026-12-20 16:25 - security: sanitize user input
