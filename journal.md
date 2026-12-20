@@ -692,3 +692,4 @@
 - 2026-12-17 13:54 - test: add regression test for #123
 - 2026-12-18 13:09 - test: assert error messages
 - 2026-12-19 09:27 - test: ensure idempotent runs
+- 2026-12-20 09:45 - refactor: extract shared helper
