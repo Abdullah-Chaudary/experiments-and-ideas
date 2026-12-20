@@ -697,3 +697,4 @@
 - 2026-12-20 12:14 - refactor: simplify nested conditionals
 - 2026-12-20 13:09 - test: exercise large payloads
 - 2026-12-20 13:39 - refactor: replace callbacks with promises
+- 2026-12-20 14:45 - notes: compare two library approaches
