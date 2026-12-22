@@ -704,3 +704,4 @@
 - 2026-12-20 18:20 - test: reproduce reported bug
 - 2026-12-20 18:52 - docs: rewrite getting-started guide
 - 2026-12-22 00:01 - test: assert error messages
+- 2026-12-22 10:24 - test: assert error messages
