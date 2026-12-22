@@ -710,3 +710,4 @@
 - 2026-12-22 12:58 - chore: consolidate config files
 - 2026-12-22 13:51 - feat: support env-based config
 - 2026-12-22 14:41 - perf: avoid full array scans
+- 2026-12-22 15:36 - chore: tidy workspace settings
