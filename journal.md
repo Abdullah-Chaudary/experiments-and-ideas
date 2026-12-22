@@ -708,3 +708,4 @@
 - 2026-12-22 11:37 - feat: implement incremental backups
 - 2026-12-22 12:29 - docs: fill in missing references
 - 2026-12-22 12:58 - chore: consolidate config files
+- 2026-12-22 13:51 - feat: support env-based config
