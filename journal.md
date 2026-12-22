@@ -703,3 +703,4 @@
 - 2026-12-20 17:21 - feat: implement session restore
 - 2026-12-20 18:20 - test: reproduce reported bug
 - 2026-12-20 18:52 - docs: rewrite getting-started guide
+- 2026-12-22 00:01 - test: assert error messages
