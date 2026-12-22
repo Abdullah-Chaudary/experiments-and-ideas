@@ -712,3 +712,4 @@
 - 2026-12-22 14:41 - perf: avoid full array scans
 - 2026-12-22 15:36 - chore: tidy workspace settings
 - 2026-12-22 16:32 - feat: build search filter builder
+- 2026-12-22 17:46 - fix: patch race condition in cache
