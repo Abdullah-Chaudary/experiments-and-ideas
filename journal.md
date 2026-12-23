@@ -716,3 +716,4 @@
 - 2026-12-22 18:34 - test: verify rollback on failure
 - 2026-12-23 11:45 - wip: mid-way through migration
 - 2026-12-23 12:45 - perf: trim redundant work
+- 2026-12-23 13:43 - feat: expose new utility function
