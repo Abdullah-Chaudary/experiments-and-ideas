@@ -720,3 +720,4 @@
 - 2026-12-23 15:01 - fix: validate date range before parse
 - 2026-12-23 15:54 - chore: prune unused deps
 - 2026-12-23 16:24 - docs: expand comment coverage
+- 2026-12-23 17:07 - perf: batch DB writes
