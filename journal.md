@@ -714,3 +714,4 @@
 - 2026-12-22 16:32 - feat: build search filter builder
 - 2026-12-22 17:46 - fix: patch race condition in cache
 - 2026-12-22 18:34 - test: verify rollback on failure
+- 2026-12-23 11:45 - wip: mid-way through migration
