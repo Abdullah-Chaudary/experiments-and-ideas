@@ -718,3 +718,4 @@
 - 2026-12-23 12:45 - perf: trim redundant work
 - 2026-12-23 13:43 - feat: expose new utility function
 - 2026-12-23 15:01 - fix: validate date range before parse
+- 2026-12-23 15:54 - chore: prune unused deps
