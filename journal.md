@@ -722,3 +722,4 @@
 - 2026-12-23 16:24 - docs: expand comment coverage
 - 2026-12-23 17:07 - perf: batch DB writes
 - 2026-12-23 17:46 - chore: reorganize docs folder
+- 2026-12-23 18:13 - feat: log structured events
