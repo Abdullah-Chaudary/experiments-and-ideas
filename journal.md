@@ -727,3 +727,4 @@
 - 2026-12-24 11:25 - docs: expand comment coverage
 - 2026-12-24 12:23 - fix: close resource leak on error
 - 2026-12-24 12:54 - test: add property-based checks
+- 2026-12-24 13:23 - style: unify error casing
