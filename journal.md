@@ -729,3 +729,4 @@
 - 2026-12-24 12:54 - test: add property-based checks
 - 2026-12-24 13:23 - style: unify error casing
 - 2026-12-24 14:17 - wip: save intermediate progress
+- 2026-12-24 14:44 - feat: add settings persistence
