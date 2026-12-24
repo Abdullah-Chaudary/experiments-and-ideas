@@ -725,3 +725,4 @@
 - 2026-12-23 18:13 - feat: log structured events
 - 2026-12-24 10:06 - notes: record reading list update
 - 2026-12-24 11:25 - docs: expand comment coverage
+- 2026-12-24 12:23 - fix: close resource leak on error
