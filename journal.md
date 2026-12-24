@@ -723,3 +723,4 @@
 - 2026-12-23 17:07 - perf: batch DB writes
 - 2026-12-23 17:46 - chore: reorganize docs folder
 - 2026-12-23 18:13 - feat: log structured events
+- 2026-12-24 10:06 - notes: record reading list update
