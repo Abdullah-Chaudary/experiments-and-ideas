@@ -731,3 +731,4 @@
 - 2026-12-24 14:17 - wip: save intermediate progress
 - 2026-12-24 14:44 - feat: add settings persistence
 - 2026-12-24 15:33 - notes: capture debugging checklist
+- 2026-12-24 16:49 - notes: document API endpoint table
