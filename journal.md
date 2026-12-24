@@ -733,3 +733,4 @@
 - 2026-12-24 15:33 - notes: capture debugging checklist
 - 2026-12-24 16:49 - notes: document API endpoint table
 - 2026-12-24 17:12 - test: parametrize date tests
+- 2026-12-24 17:52 - chore: initialize repo structure
