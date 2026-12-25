@@ -734,3 +734,4 @@
 - 2026-12-24 16:49 - notes: document API endpoint table
 - 2026-12-24 17:12 - test: parametrize date tests
 - 2026-12-24 17:52 - chore: initialize repo structure
+- 2026-12-25 12:41 - style: adjust naming to snake_case
