@@ -741,3 +741,4 @@
 - 2026-12-25 16:27 - test: parametrize date tests
 - 2026-12-25 17:10 - style: shorten verbose conditionals
 - 2026-12-25 17:57 - perf: lazy-load heavy modules
+- 2026-12-25 18:36 - docs: update project README
