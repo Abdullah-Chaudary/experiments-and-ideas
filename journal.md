@@ -739,3 +739,4 @@
 - 2026-12-25 15:05 - notes: summarize conference talk
 - 2026-12-25 15:43 - feat: support multiple output formats
 - 2026-12-25 16:27 - test: parametrize date tests
+- 2026-12-25 17:10 - style: shorten verbose conditionals
