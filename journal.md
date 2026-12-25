@@ -737,3 +737,4 @@
 - 2026-12-25 12:41 - style: adjust naming to snake_case
 - 2026-12-25 13:49 - refactor: reduce duplicated logic
 - 2026-12-25 15:05 - notes: summarize conference talk
+- 2026-12-25 15:43 - feat: support multiple output formats
