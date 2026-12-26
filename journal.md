@@ -743,3 +743,4 @@
 - 2026-12-25 17:57 - perf: lazy-load heavy modules
 - 2026-12-25 18:36 - docs: update project README
 - 2026-12-26 12:15 - refactor: invert condition for clarity
+- 2026-12-26 13:35 - feat: add file watcher
