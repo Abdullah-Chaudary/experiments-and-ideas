@@ -746,3 +746,4 @@
 - 2026-12-26 13:35 - feat: add file watcher
 - 2026-12-26 14:34 - test: exercise large payloads
 - 2026-12-26 15:33 - test: snapshot serializer output
+- 2026-12-26 16:38 - refactor: extract shared helper
