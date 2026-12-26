@@ -748,3 +748,4 @@
 - 2026-12-26 15:33 - test: snapshot serializer output
 - 2026-12-26 16:38 - refactor: extract shared helper
 - 2026-12-26 17:10 - refactor: rename module for clarity
+- 2026-12-26 18:20 - test: confirm sorting is stable
