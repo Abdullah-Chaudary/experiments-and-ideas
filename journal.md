@@ -752,3 +752,4 @@
 - 2026-12-27 12:50 - fix: correct timestamp formatting
 - 2026-12-28 18:00 - chore: tidy workspace settings
 - 2026-12-28 18:36 - security: tighten file permissions
+- 2026-12-28 19:38 - feat: log structured events
