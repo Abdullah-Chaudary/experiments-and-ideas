@@ -756,3 +756,4 @@
 - 2026-12-28 20:58 - chore: refresh lockfile
 - 2026-12-28 21:31 - fix: handle missing keys gracefully
 - 2026-12-28 21:54 - perf: batch DB writes
+- 2026-12-28 22:21 - chore: bump dependency versions
