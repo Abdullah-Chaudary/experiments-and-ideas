@@ -758,3 +758,4 @@
 - 2026-12-28 21:54 - perf: batch DB writes
 - 2026-12-28 22:21 - chore: bump dependency versions
 - 2026-12-28 22:54 - test: add unit tests for parser
+- 2026-12-29 00:12 - feat: implement session restore
