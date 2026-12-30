@@ -760,3 +760,4 @@
 - 2026-12-28 22:54 - test: add unit tests for parser
 - 2026-12-29 00:12 - feat: implement session restore
 - 2026-12-29 01:27 - refactor: unify error handling paths
+- 2026-12-30 08:29 - chore: sync package metadata
