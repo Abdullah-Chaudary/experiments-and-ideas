@@ -769,3 +769,4 @@
 - 2026-12-30 13:35 - docs: clean up outdated examples
 - 2026-12-30 14:13 - fix: handle unicode filenames
 - 2026-12-30 15:14 - refactor: tidy up module boundaries
+- 2026-12-30 15:48 - refactor: extract shared helper
