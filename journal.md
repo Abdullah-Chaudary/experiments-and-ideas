@@ -766,3 +766,4 @@
 - 2026-12-30 11:23 - perf: preallocate buffers
 - 2026-12-30 11:56 - feat: implement incremental backups
 - 2026-12-30 12:23 - notes: outline weekend study plan
+- 2026-12-30 13:35 - docs: clean up outdated examples
