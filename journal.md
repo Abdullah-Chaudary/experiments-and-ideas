@@ -764,3 +764,4 @@
 - 2026-12-30 09:28 - test: add integration test for sync
 - 2026-12-30 10:14 - test: check concurrent writes
 - 2026-12-30 11:23 - perf: preallocate buffers
+- 2026-12-30 11:56 - feat: implement incremental backups
