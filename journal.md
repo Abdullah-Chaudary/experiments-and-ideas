@@ -768,3 +768,4 @@
 - 2026-12-30 12:23 - notes: outline weekend study plan
 - 2026-12-30 13:35 - docs: clean up outdated examples
 - 2026-12-30 14:13 - fix: handle unicode filenames
+- 2026-12-30 15:14 - refactor: tidy up module boundaries
