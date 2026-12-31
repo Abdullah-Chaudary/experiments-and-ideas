@@ -771,3 +771,4 @@
 - 2026-12-30 15:14 - refactor: tidy up module boundaries
 - 2026-12-30 15:48 - refactor: extract shared helper
 - 2026-12-30 16:39 - refactor: standardize log formatting
+- 2026-12-31 13:29 - notes: draft interview cheat sheet
