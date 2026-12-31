@@ -772,3 +772,4 @@
 - 2026-12-30 15:48 - refactor: extract shared helper
 - 2026-12-30 16:39 - refactor: standardize log formatting
 - 2026-12-31 13:29 - notes: draft interview cheat sheet
+- 2026-12-31 13:51 - docs: fill in missing references
