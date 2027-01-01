@@ -777,3 +777,4 @@
 - 2026-12-31 16:21 - style: consistent error message case
 - 2027-01-01 13:13 - build: cache intermediate artifacts
 - 2027-01-01 13:52 - chore: prune unused deps
+- 2027-01-01 14:16 - style: fix inconsistent quotes
