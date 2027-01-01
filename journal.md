@@ -779,3 +779,4 @@
 - 2027-01-01 13:52 - chore: prune unused deps
 - 2027-01-01 14:16 - style: fix inconsistent quotes
 - 2027-01-01 15:13 - feat: add interactive prompt flow
+- 2027-01-01 16:13 - notes: list gotchas encountered
