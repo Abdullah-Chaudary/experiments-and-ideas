@@ -781,3 +781,4 @@
 - 2027-01-01 15:13 - feat: add interactive prompt flow
 - 2027-01-01 16:13 - notes: list gotchas encountered
 - 2027-01-01 17:14 - wip: park work in progress
+- 2027-01-01 17:54 - test: mock external service calls
