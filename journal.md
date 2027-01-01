@@ -775,3 +775,4 @@
 - 2026-12-31 13:51 - docs: fill in missing references
 - 2026-12-31 15:11 - style: unify trailing commas
 - 2026-12-31 16:21 - style: consistent error message case
+- 2027-01-01 13:13 - build: cache intermediate artifacts
